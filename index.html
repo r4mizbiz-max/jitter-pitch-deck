@@ -393,6 +393,130 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
 .offer-amt{font-size:clamp(52px,6vw,76px);font-weight:900;letter-spacing:-2.5px;line-height:.95;margin-top:16px}
 .offer-for{margin-top:12px;font-size:clamp(18px,2vw,24px);font-weight:800;letter-spacing:-.3px}
 
+/* how the ads go up */
+.slide.risk,.slide.agents,.slide.hud,.slide.invest,.slide.start{justify-content:flex-start;padding:60px 40px 82px}
+.slide.risk .wrap,.slide.agents .wrap,.slide.hud .wrap,.slide.invest .wrap,.slide.start .wrap{
+  height:100%;min-height:0;display:flex;flex-direction:column;max-width:1360px}
+.slide.hud{overflow:hidden;padding-bottom:100px}
+.slide.hud h2{font-size:clamp(26px,3vw,36px);margin-bottom:0}
+.slide.hud .kicker{margin-bottom:8px}
+.flow{flex:1;display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;gap:8px;align-items:stretch;margin-top:16px;min-height:0}
+.flow-step{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:22px;padding:28px 24px;display:flex;flex-direction:column;justify-content:center}
+.flow-step.mid{border-color:rgba(47,107,255,.55);background:linear-gradient(180deg,rgba(47,107,255,.14),var(--panel2))}
+.flow-step.end{border-color:rgba(245,187,63,.5);background:linear-gradient(180deg,rgba(245,187,63,.1),var(--panel2))}
+.flow-n{font-size:12px;font-weight:800;letter-spacing:1.2px;color:var(--blue-l)}
+.flow-step.end .flow-n{color:var(--gold)}
+.flow-step h3{font-size:clamp(24px,2.4vw,34px);margin:10px 0 12px}
+.flow-step p{font-size:clamp(15px,1.5vw,18px);line-height:1.45;color:var(--ink2)}
+.flow-step p b{color:#fff}
+.flow-arrow{display:grid;place-items:center;color:var(--blue-l);font-size:28px;font-weight:900}
+.punch{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.punch div{padding:22px 26px;font-size:clamp(22px,2.4vw,32px);font-weight:900;letter-spacing:-.6px;line-height:1.15}
+.punch .rec{background:rgba(47,107,255,.18)}
+.punch .rsk{background:rgba(245,187,63,.12);color:var(--gold)}
+
+.feed-empty,.zip-empty{min-height:250px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-weight:700;font-size:14px;line-height:1.45;border:1px dashed var(--line2);border-radius:12px;padding:20px}
+.zip.pop{opacity:0;transform:translateY(10px)}
+.zip.pop.in{opacity:1;transform:none;transition:.4s ease}
+.zip.pop.in.cold{opacity:.42}
+
+/* set call — problem and fix are the slide */
+.duel{flex:1.15;display:grid;grid-template-columns:1fr 1fr;gap:16px;min-height:0;margin-top:4px}
+.duel-card{border-radius:22px;padding:28px 28px;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line)}
+.duel-card.bad{background:linear-gradient(180deg,rgba(255,84,104,.14),var(--panel2));border-color:rgba(255,84,104,.45)}
+.duel-card.good{background:linear-gradient(180deg,rgba(39,208,138,.12),var(--panel2));border-color:rgba(39,208,138,.45)}
+.duel-card .pk{font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;margin-bottom:10px}
+.duel-card.bad .pk{color:var(--red)}
+.duel-card.good .pk{color:var(--green)}
+.duel-card h3{font-size:clamp(28px,3.2vw,44px);line-height:1.05;letter-spacing:-1px;margin-bottom:12px}
+.duel-card p{font-size:clamp(16px,1.6vw,20px);line-height:1.4;color:var(--ink2)}
+.duel-card p b{color:#fff}
+.slide.agents .twocol{flex:1;min-height:0;margin-top:14px}
+.slide.agents .stepcard{padding:18px 18px 14px}
+.slide.agents .chk{gap:7px}
+.slide.agents .chk .ci{font-size:13.5px}
+
+/* client portal */
+.portal{flex:1;min-height:0;margin-top:10px;display:grid;grid-template-columns:196px 1fr;background:#0c1322;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pmain,.ppane,.sfeed,.cal-layout{min-height:0}
+.pside{background:#090f1c;border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:6px}
+.pside .brand{font-weight:900;font-size:15px;padding:4px 10px 14px;letter-spacing:-.3px}
+.pside .brand span{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.4px;margin-top:3px}
+.ptab{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font-family:inherit;font-weight:800;font-size:14px;color:var(--ink2);background:transparent;border:none;border-radius:10px;padding:11px 12px;cursor:pointer}
+.ptab svg{width:18px;height:18px;stroke:currentColor;flex-shrink:0}
+.ptab:hover{background:rgba(255,255,255,.04);color:#fff}
+.ptab.on{background:rgba(47,107,255,.18);color:#fff}
+.pmain{min-width:0;min-height:0;display:flex;flex-direction:column}
+.phead{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.phead b{font-size:16px}
+.phead span{color:var(--muted);font-size:12.5px;font-weight:600}
+.ppane{display:none;flex:1;min-height:0;flex-direction:column}
+.ppane.on{display:flex}
+.sfeed{flex:1;overflow:auto;padding:8px 12px 16px}
+.smsg{display:flex;gap:10px;padding:12px 8px;border-bottom:1px solid rgba(30,43,69,.7)}
+.sav{width:36px;height:36px;border-radius:8px;display:grid;place-items:center;font-weight:800;color:#fff;flex-shrink:0;font-size:12px}
+.sbody{flex:1;min-width:0}
+.smeta{display:flex;align-items:baseline;gap:8px}
+.snm{font-weight:800;font-size:14px}
+.sapp{font-size:10px;font-weight:800;letter-spacing:.4px;color:var(--blue-l);background:rgba(47,107,255,.16);border-radius:4px;padding:1px 5px}
+.stm{font-size:11px;color:var(--muted);font-weight:600}
+.stitle{font-weight:800;font-size:15px;margin-top:3px;letter-spacing:-.2px}
+.smsg.done-closed .stitle{color:var(--gold)}
+.smsg.done-noshow .stitle,.smsg.done-no .stitle{color:var(--red)}
+.smsg.done-showed .stitle,.smsg.done-think .stitle{color:var(--green)}
+.smsg.done-resched .stitle{color:var(--blue-l)}
+.sfacts{font-size:13px;color:var(--ink2);margin-top:3px;line-height:1.4}
+.sact{margin-top:10px}
+.sask{font-size:13px;font-weight:800;margin-bottom:8px}
+.sact button{font-family:inherit;font-size:12.5px;font-weight:800;border-radius:8px;padding:7px 11px;margin:0 6px 6px 0;cursor:pointer;border:1px solid var(--line2);background:#152038;color:var(--ink)}
+.sact button:hover{border-color:var(--blue);color:#fff}
+.sact .amtrow{display:flex;align-items:center;gap:8px;margin-top:4px}
+.sact .amtrow input{width:130px;background:#070b16;border:1px solid var(--line);border-radius:8px;color:#fff;font-family:inherit;font-weight:700;padding:8px 10px;font-size:14px}
+.sact .amtrow input:focus{outline:none;border-color:var(--gold)}
+.sact .dol{font-weight:800;color:var(--gold)}
+.cal-layout{flex:1;min-height:0;display:grid;grid-template-columns:1.2fr .9fr;gap:12px;padding:12px}
+.month{min-height:0;display:flex;flex-direction:column;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}
+.month-label{font-weight:800;margin-bottom:8px}
+.month-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:22px;grid-auto-rows:minmax(28px,1fr);gap:4px}
+.month-grid .dw{font-size:11px;font-weight:800;color:var(--muted);text-align:center}
+.day{border:1px solid var(--line);border-radius:8px;padding:4px;font-size:12px;font-weight:700;color:var(--ink2);background:var(--panel);cursor:pointer;overflow:hidden;min-height:0}
+.day:hover{border-color:var(--blue)}
+.day.on{border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}
+.day .chip{display:block;margin-top:2px;font-size:10px;font-weight:800;color:#fff;background:var(--blue);border-radius:4px;padding:1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.day .chip.g{background:#1c8f62}
+.detail{min-height:0;overflow:auto;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px 16px 18px}
+.detail .who{font-size:22px;font-weight:900;letter-spacing:-.4px}
+.detail .when{color:var(--blue-l);font-weight:700;margin:4px 0 12px;font-size:14px}
+.dline{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.dline span{color:var(--muted);font-weight:700;flex-shrink:0}
+.dline b{font-weight:700;text-align:right}
+.dnotes{margin-top:14px;background:rgba(47,107,255,.08);border:1px solid rgba(47,107,255,.28);border-radius:12px;padding:12px 14px}
+.dnotes .nl{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--blue-l);margin-bottom:6px}
+.dnotes p{font-size:14px;line-height:1.45;color:var(--ink2)}
+.detail .idle{color:var(--muted);font-weight:700;line-height:1.45;padding-top:24px}
+
+/* investment fills the frame */
+.slide.invest .inv{flex:1;margin-top:10px;align-items:stretch}
+.slide.invest .inv-card{display:flex;flex-direction:column;justify-content:flex-start;padding:22px 22px 18px}
+.slide.invest .inv-price{font-size:clamp(40px,4vw,56px)}
+.rail{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;gap:12px;margin-top:6px}
+.rail-node{font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--blue-l);white-space:nowrap}
+.rail-node.gold{color:var(--gold)}
+.rail-bar{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+
+/* start options */
+.slide.start .offers{flex:1;margin-top:16px;align-items:stretch}
+.slide.start .offer{display:flex;flex-direction:column;padding:28px 28px 22px}
+.offer.chosen{box-shadow:0 0 0 2px var(--blue),0 24px 50px -28px var(--blue-glow)}
+.offer.best.chosen{box-shadow:0 0 0 2px var(--gold),0 30px 70px -34px rgba(245,187,63,.55)}
+.drop-toggle{margin-top:18px;align-self:flex-start;background:transparent;border:1px solid var(--line2);color:var(--ink);font-family:inherit;font-weight:800;font-size:13.5px;border-radius:10px;padding:8px 12px;cursor:pointer}
+.drop-toggle:hover{border-color:var(--blue)}
+.drop{display:none;margin-top:12px;background:rgba(7,11,22,.45);border:1px solid var(--line);border-radius:12px;padding:14px 14px;font-size:15px;line-height:1.45;color:var(--ink2)}
+.drop.open{display:block}
+.drop b{color:#fff}
+.choose{margin-top:auto;width:100%;justify-content:center}
+.offer.chosen .choose{background:#12306e}
+
 .topbar{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:space-between;
   padding:0 24px;z-index:50;pointer-events:none}
 .topbar .lg{height:22px;opacity:.9;pointer-events:auto}
@@ -411,7 +535,9 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
 .hint{position:fixed;bottom:26px;right:24px;font-size:12px;color:var(--muted);z-index:50;font-weight:600}
 
 @media (max-width:980px){
-  .pipe,.target-wrap,.q-grid,.twocol,.pain,.hud,.offers,.inv,.ads-row{grid-template-columns:1fr}
+  .pipe,.target-wrap,.q-grid,.twocol,.pain,.hud,.offers,.inv,.ads-row,.duel,.flow,.punch,.cal-layout{grid-template-columns:1fr}
+  .flow-arrow{display:none}
+  .portal{grid-template-columns:1fr}
   .tl{grid-template-columns:1fr 1fr}
   .tl::before{display:none}
   .ads-row{flex-wrap:wrap;align-items:flex-start}
@@ -448,16 +574,18 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
   .zipgrid{gap:6px;margin-top:6px}
   .btn{padding:8px 12px;font-size:13.5px}
   .widebtn{margin-top:6px}
-  .slide.hud .wrap{height:calc(100vh - 142px);display:flex;flex-direction:column;min-height:0}
-  .slack,.slack-main,.sfeed,.calcard{min-height:0}
-  .slide.hud .lead{font-size:15px;line-height:1.35}
-  .hud{flex:1;min-height:0;margin-top:8px;height:auto}
-  .slack{max-height:none;height:100%}
-  .calcard{height:100%;overflow:auto}
-  .smsg{padding:6px}
-  .shead{padding:8px 12px}
-  .dcal{gap:3px}
-  .dcal .cd{aspect-ratio:1.05;font-size:11px;padding:2px}
+  .slide.risk,.slide.agents,.slide.hud,.slide.invest,.slide.start{padding:52px 28px 74px}
+  .slide.hud{padding-bottom:100px}
+  .duel-card{padding:16px 18px}
+  .duel-card h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
+  .duel-card p{font-size:14.5px}
+  .flow-step{padding:16px 16px}
+  .flow-step h3{font-size:22px;margin:6px 0 8px}
+  .flow-step p{font-size:14px}
+  .punch div{padding:14px 16px;font-size:20px}
+  .slide.agents .chk .ci{font-size:12.5px}
+  .slide.agents .stepcard{padding:14px 14px 10px}
+  .portal{margin-top:6px}
   .email{margin-top:6px}
   .em-top{padding:10px 16px}
   .em-subj{font-size:16px;margin-top:6px}
@@ -516,7 +644,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
       <h2>Four stages. One result:<br>a calendar full of <span class="hl">qualified, seated appointments.</span></h2>
       <p class="lead">Every lead runs the exact same gauntlet before it ever hits your calendar. Click any stage to jump to it.</p>
       <div class="pipe">
-        <div class="pstep" data-jump="s-generate">
+        <div class="pstep" data-jump="s-risk">
           <div class="pn">01</div>
           <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
           <h3>Generate</h3>
@@ -548,30 +676,58 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     </div>
   </section>
 
-  <!-- 3 · GENERATE -->
+  <!-- 3 · HOW THE ADS GO UP -->
+  <section class="slide risk" id="s-risk">
+    <div class="wrap wide">
+      <div class="kicker"><span class="num">01</span>Lead Generation · How the ads go up</div>
+      <h2>We put the ads up.<br><span class="hl">You get the name.</span></h2>
+      <div class="flow">
+        <div class="flow-step">
+          <div class="flow-n">01 · Our account</div>
+          <h3>Unbranded. Ours.</h3>
+          <p>We have our own ad account. It is not yours, and it is not branded to you. <b>We</b> are the ones running it.</p>
+        </div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-step mid">
+          <div class="flow-n">02 · Your face and brand</div>
+          <h3>Your name on every ad.</h3>
+          <p>The creative wears <b>your face</b> and <b>your company name</b>. Homeowners see you. The recognition and the brand awareness are yours.</p>
+        </div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-step end">
+          <div class="flow-n">03 · Your local area</div>
+          <h3>We pay. We carry it.</h3>
+          <p>We run those ads in <b>your area</b>. We pay for them, and we carry <b>all</b> of the ad spend risk.</p>
+        </div>
+      </div>
+      <div class="punch">
+        <div class="rec">You get the recognition.</div>
+        <div class="rsk">We take the risk.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · GENERATE -->
   <section class="slide dense gen" id="s-generate">
     <div class="wrap wide">
       <div class="kicker"><span class="num">01</span>Lead Generation · AI Meta Targeting</div>
       <h2>We don't buy leads. We <span class="hl">hunt</span> them.</h2>
       <p class="lead">Our AI Meta targeting ignores everyone except homeowners who want <b style="color:#fff">cabinet refacing right now</b> — not four months ago — and sit in the <b style="color:#fff">budget and credit band</b> you actually want to quote.</p>
-      <div class="risk">
-        <div class="risk-k">We go out of pocket.</div>
-        <p>We run the ads through <b>our Facebook and our channels</b>, with <b>your face and your brand</b>. You get the marketing. We take on all the ad spend risk — and we generate the leads.</p>
-      </div>
       <div class="target-wrap">
         <div class="scanbox" id="scanbox">
           <div class="scanline"></div>
           <h3>Live targeting feed</h3>
-          <div class="scan-sub">Watch the AI accept the right homeowners and throw out the rest.</div>
-          <div class="feed" id="feed"></div>
+          <div class="scan-sub">Empty until you run it. Watch the AI keep the right homeowners and throw out the rest.</div>
+          <div class="feed" id="feed"><div class="feed-empty">Nothing in the feed yet.<br>Hit Run AI scan.</div></div>
           <button class="btn widebtn" id="scanBtn" type="button">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.2-8.5"/><path d="M21 3v6h-6"/></svg>Run AI scan
           </button>
         </div>
         <div class="zipbox">
           <h3>Affluent ZIP targeting</h3>
-          <div class="scan-sub">We only spend where the money is. Toggle the AI targeting layer.</div>
+          <div class="scan-sub">Empty until you turn the layer on. Then we only spend where the money is.</div>
           <div class="zipgrid" id="zipgrid"></div>
+          <div class="zip-empty" id="zipEmpty">Targeting layer is off.</div>
           <button class="btn ghost widebtn" id="zipBtn" type="button">Show AI targeting layer</button>
         </div>
       </div>
@@ -635,22 +791,22 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     </div>
   </section>
 
-  <!-- 6 · AGENTS -->
-  <section class="slide dense agents" id="s-agents">
+  <!-- 7 · AGENTS -->
+  <section class="slide agents" id="s-agents">
     <div class="wrap wide">
       <div class="kicker"><span class="num">02</span>Qualify &amp; Set · The Set Call</div>
-      <h2>A sales agent who knows your business <span class="hl">cold.</span></h2>
-      <div class="pain">
-        <div class="bad">
+      <div class="duel">
+        <div class="duel-card bad">
           <div class="pk">The problem</div>
-          <p>A lot of contractors call leads all day — wasting their time and, ultimately, their money.</p>
+          <h3>Hours every day, calling leads.</h3>
+          <p>Contractors waste hours chasing people who don't answer. The day disappears. So does the money.</p>
         </div>
-        <div class="good">
-          <div class="pk">With us</div>
-          <p>We do all the calling for you. That saves you the time and the money.</p>
+        <div class="duel-card good">
+          <div class="pk">The fix</div>
+          <h3>We do all the calling.</h3>
+          <p>You stop dialing. <b>We call every lead</b> — and you get the time and the money back.</p>
         </div>
       </div>
-      <p class="lead">Before a single call is made, we turn our internal sales agent into an expert on <b style="color:#fff">your</b> company.</p>
       <div class="twocol">
         <div class="stepcard">
           <div class="badge">FIRST — WE TRAIN</div>
@@ -707,30 +863,39 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     </div>
   </section>
 
-  <!-- 8 · SLACK + CALENDAR -->
-  <section class="slide dense hud" id="s-hud">
+  <!-- 9 · PORTAL -->
+  <section class="slide hud" id="s-hud">
     <div class="wrap wide">
       <div class="kicker"><span class="num">04</span>Backend · Your Command Center</div>
-      <h2>Total transparency, 24/7.</h2>
-      <p class="lead">Every booked appointment is posted in Slack. After the visit, you set the disposition — showed, no-show, or closed — and the message updates. The calendar stays beside it.</p>
-      <div class="hud">
-        <div class="slack" id="slack">
-          <aside class="sslide">
-            <div class="sws">Your company</div>
-            <div class="sch"># appointments</div>
-            <div class="sch-note">Notifications and dispositions for cabinet refacing visits.</div>
-          </aside>
-          <div class="slack-main">
-            <div class="shead"><b># appointments</b><span>Jitter posts every booked appointment here</span></div>
+      <h2 style="margin-bottom:0">Total transparency, 24/7.</h2>
+      <div class="portal" id="portal">
+        <aside class="pside">
+          <div class="brand">Your portal<span>Cabinet refacing · live</span></div>
+          <button class="ptab" type="button" data-tab="cal">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Calendar
+          </button>
+          <button class="ptab on" type="button" data-tab="appts">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Appointments
+          </button>
+        </aside>
+        <div class="pmain">
+          <div class="ppane on" id="pane-appts">
+            <div class="phead"><b># appointments</b><span>Jitter posts bookings and asks how the visit went</span></div>
             <div class="sfeed" id="slackFeed"></div>
           </div>
-        </div>
-        <div class="calcard">
-          <h3>Your booked calendar</h3>
-          <div class="dcal">
-            <div class="dw">S</div><div class="dw">M</div><div class="dw">T</div><div class="dw">W</div><div class="dw">T</div><div class="dw">F</div><div class="dw">S</div>
+          <div class="ppane" id="pane-cal">
+            <div class="phead"><b>Booked calendar</b><span id="calLabel">This month</span></div>
+            <div class="cal-layout">
+              <div class="month">
+                <div class="month-grid" id="dcalGrid"></div>
+              </div>
+              <div class="detail" id="calDetail">
+                <div class="idle">Click a day or a name. Mary and John share one day — open either for the full set-call file.</div>
+              </div>
+            </div>
           </div>
-          <div class="dcal" id="dcalGrid" style="margin-top:6px"></div>
         </div>
       </div>
     </div>
@@ -781,11 +946,18 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
   </section>
 
   <!-- 11 · INVESTMENT -->
-  <section class="slide dense" id="s-invest">
+  <section class="slide invest" id="s-invest">
     <div class="wrap wide">
       <div class="kicker"><span class="dot"></span>The investment</div>
       <h2>How the investment works.</h2>
       <p class="lead">This isn't a forever model. Honestly, we don't make much on it. <b style="color:#fff">It's how we earn your trust.</b></p>
+      <div class="rail" aria-hidden="true">
+        <div class="rail-node">Day 1</div>
+        <div class="rail-bar"></div>
+        <div class="rail-node">Day 25–26</div>
+        <div class="rail-bar"></div>
+        <div class="rail-node gold">Scale</div>
+      </div>
       <div class="inv">
         <div class="inv-card">
           <div class="inv-when">Day 1–30</div>
@@ -822,25 +994,31 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
   </section>
 
   <!-- 12 · START TODAY -->
-  <section class="slide" id="s-start">
+  <section class="slide start" id="s-start">
     <div class="wrap wide">
       <div class="kicker"><span class="dot"></span>Today</div>
       <h2>How we start today.</h2>
-      <p class="lead">Two ways in. Same seated appointments.</p>
+      <p class="lead">Two ways in. Same seated appointments. Open either one, then choose.</p>
       <div class="offers">
-        <div class="offer">
+        <div class="offer" id="offer-pay">
           <div class="offer-k">Pay as you go</div>
           <div class="pair">
             <div><div class="big">$500</div><div class="lbl">setup</div></div>
             <div class="plus">+</div>
             <div><div class="big">$247</div><div class="lbl">per seated appointment</div></div>
           </div>
+          <button class="drop-toggle" type="button" data-drop="pay" aria-expanded="false">What's included</button>
+          <div class="drop" id="drop-pay">The <b>setup fee is non-refundable</b>, paid one time to get started. Then it's simply <b>$247 per seated appointment</b>, pay as you go.</div>
+          <button class="btn choose" type="button" data-choose="pay">Choose this option</button>
         </div>
-        <div class="offer best">
+        <div class="offer best" id="offer-up">
           <div class="gv">Great value</div>
           <div class="offer-k">Upfront</div>
           <div class="offer-amt">$1,235</div>
           <div class="offer-for">5 appointments upfront</div>
+          <button class="drop-toggle" type="button" data-drop="up" aria-expanded="false">What's included</button>
+          <div class="drop" id="drop-up">We <b>waive the setup fee</b>. You only pay for appointments — you just <b>buy 5 upfront</b>.</div>
+          <button class="btn choose" type="button" data-choose="up">Choose this option</button>
         </div>
       </div>
     </div>
@@ -850,7 +1028,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
 
 <div class="nav">
   <button id="prevBtn" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
-  <span class="count" id="count">1 / 12</span>
+  <span class="count" id="count">1 / 13</span>
   <button id="nextBtn" type="button" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
 </div>
 <div class="dots" id="dotNav"></div>
@@ -890,7 +1068,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     var t=e.target;
     var tag=t.tagName;
     if(tag==='INPUT'||tag==='SELECT'||tag==='TEXTAREA') return;
-    if(t.closest && t.closest('.ad-tile') && (e.key===' '||e.key==='Enter')){ e.preventDefault(); return; }
+    if(t.closest && t.closest('.ad-tile, .portal, .offer, .surveycard, .scanbox, .zipbox, .flow, .duel') && (e.key===' '||e.key==='Enter')){ e.preventDefault(); return; }
     if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){ e.preventDefault(); next(); }
     else if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); prev(); }
     else if(e.key==='Home'){ go(0); } else if(e.key==='End'){ go(N-1); }
@@ -913,11 +1091,10 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     {n:'Mike (ABC LLC)',d:'Office cabinet refinishing · 9 commercial units',ok:false,c:'#8b93a7',t:'Not a home'}
   ];
   var feed=document.getElementById('feed'), scanBtn=document.getElementById('scanBtn'), scanbox=document.getElementById('scanbox');
-  var builtFeed=false;
-  function buildFeed(){
-    feed.innerHTML=''; builtFeed=true;
+  function runScan(){
+    feed.innerHTML='';
     LEADS.forEach(function(L){
-      var el=document.createElement('div'); el.className='lead-card in judged '+(L.ok?'pass':'fail');
+      var el=document.createElement('div'); el.className='lead-card';
       el.innerHTML='<span class="av" style="background:'+L.c+'">'+L.n.charAt(0)+'</span>'+
         '<div class="meta"><div class="nm">'+L.n+'<span class="tag-chip '+(L.ok?'g':'r')+'">'+L.t+'</span></div><div class="de">'+L.d+'</div></div>'+
         '<div class="verdict '+(L.ok?'ok':'no')+'">'+(L.ok?
@@ -925,20 +1102,16 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
           '<svg viewBox="0 0 24 24" fill="none" stroke="#ff5468" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>')+'</div>';
       el._ok=L.ok; feed.appendChild(el);
     });
-  }
-  function runScan(){
-    if(!builtFeed) buildFeed();
     var cards=[].slice.call(feed.children);
-    cards.forEach(function(c){ c.classList.remove('in','judged','pass','fail'); });
     scanBtn.disabled=true; scanbox.classList.add('scanning');
     setTimeout(function(){ scanbox.classList.remove('scanning'); },1600);
     cards.forEach(function(c,i){
-      setTimeout(function(){ c.classList.add('in'); },260+i*180);
-      setTimeout(function(){ c.classList.add('judged'); c.classList.add(c._ok?'pass':'fail'); },260+i*180+280);
+      setTimeout(function(){ c.classList.add('in'); },220+i*170);
+      setTimeout(function(){ c.classList.add('judged'); c.classList.add(c._ok?'pass':'fail'); },220+i*170+260);
     });
-    setTimeout(function(){ scanBtn.disabled=false; },260+cards.length*180+400);
+    setTimeout(function(){ scanBtn.disabled=false; },220+cards.length*170+400);
   }
-  scanBtn.addEventListener('click',function(e){ e.stopPropagation(); runScan(); });
+  scanBtn.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); runScan(); });
 
   var ZIPS=[
     {z:'90272',c:'Pacific Palisades, CA',v:'$3.2M median',hot:true},
@@ -948,22 +1121,26 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     {z:'94027',c:'Atherton, CA',v:'$7.9M median',hot:true},
     {z:'77053',c:'Houston, TX',v:'$190k median',hot:false}
   ];
-  var zipgrid=document.getElementById('zipgrid'), zipBtn=document.getElementById('zipBtn'), zipOn=false;
-  ZIPS.forEach(function(Z){
-    var el=document.createElement('div'); el.className='zip';
-    el.innerHTML='<span class="pin"></span><div class="z">'+Z.z+'</div><div class="c">'+Z.c+'</div><div class="v">'+Z.v+'</div>';
-    el._hot=Z.hot; zipgrid.appendChild(el);
-  });
-  zipBtn.addEventListener('click',function(e){
-    e.stopPropagation();
-    zipOn=!zipOn;
-    [].slice.call(zipgrid.children).forEach(function(el,i){
-      setTimeout(function(){
-        el.classList.remove('hot','cold');
-        if(zipOn) el.classList.add(el._hot?'hot':'cold');
-      },i*70);
+  var zipgrid=document.getElementById('zipgrid'), zipBtn=document.getElementById('zipBtn'), zipEmpty=document.getElementById('zipEmpty'), zipOn=false;
+  function showZips(){
+    zipgrid.innerHTML='';
+    if(zipEmpty) zipEmpty.style.display='none';
+    ZIPS.forEach(function(Z,i){
+      var el=document.createElement('div'); el.className='zip pop';
+      el.innerHTML='<span class="pin"></span><div class="z">'+Z.z+'</div><div class="c">'+Z.c+'</div><div class="v">'+Z.v+'</div>';
+      zipgrid.appendChild(el);
+      setTimeout(function(){ el.classList.add('in'); el.classList.add(Z.hot?'hot':'cold'); }, 40+i*90);
     });
-    zipBtn.textContent=zipOn?'Reset targeting':'Show AI targeting layer';
+  }
+  function hideZips(){
+    zipgrid.innerHTML='';
+    if(zipEmpty) zipEmpty.style.display='';
+  }
+  zipBtn.addEventListener('click',function(e){
+    e.preventDefault(); e.stopPropagation();
+    zipOn=!zipOn;
+    if(zipOn) showZips(); else hideZips();
+    zipBtn.textContent=zipOn?'Hide targeting layer':'Show AI targeting layer';
   });
 
   /* 4 · ads */
@@ -1055,7 +1232,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     bar(14);
     scBody.innerHTML=
       '<div class="sc-step on"><div class="sc-q">What\'s your ZIP code?</div><div class="sc-sub">Step 1 of 5</div>'+
-      '<div class="sc-field"><label>ZIP code</label><input id="svZip" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="90272" value="'+esc(sv.zip)+'"></div>'+
+      '<div class="sc-field"><label>ZIP code</label><input id="svZip" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="92592" value="'+esc(sv.zip)+'"><div class="sc-sub" style="margin:8px 0 0">Example: 92592 · Temecula</div></div>'+
       '<div class="sc-cta"><button class="go" id="svZipGo" type="button"'+(sv.zip.length===5?'':' disabled')+'>Continue →</button></div></div>';
     var z=document.getElementById('svZip'), g=document.getElementById('svZipGo');
     function sync(){ z.value=z.value.replace(/\D/g,'').slice(0,5); g.disabled=z.value.length!==5; }
@@ -1068,7 +1245,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     bar(24);
     scBody.innerHTML=
       '<div class="sc-step on"><div class="sc-search"><div class="geo"><i></i></div>'+
-      '<h4>Searching for offers in your area...</h4><p>ZIP '+esc(sv.zip)+'</p></div></div>';
+      '<h4>Searching for offers in your area...</h4><p>'+(sv.zip==='92592'?'Temecula · 92592':'ZIP '+esc(sv.zip))+'</p></div></div>';
     if(searchTimer) clearTimeout(searchTimer);
     searchTimer=setTimeout(function(){ searchTimer=null; screenSize(); },1000);
   }
@@ -1152,7 +1329,7 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     scBody.innerHTML=
       '<div class="sc-step on"><div class="sc-q">Last step — where\'s the project?</div><div class="sc-sub">So we know where to meet you.</div>'+
       '<div class="sc-field"><label>Street address</label><input id="svAddr" placeholder="123 Main St"></div>'+
-      '<div class="sc-field"><label>City, State, ZIP</label><input id="svCity" placeholder="Austin, TX 78701"></div>'+
+      '<div class="sc-field"><label>City, State, ZIP</label><input id="svCity" placeholder="Temecula, CA 92592"></div>'+
       '<div class="sc-cta"><button class="sc-back" type="button" data-back>Back</button><button class="go" id="svFin" type="button" disabled>Book my appointment →</button></div></div>';
     var a=document.getElementById('svAddr'),c=document.getElementById('svCity'),f=document.getElementById('svFin');
     function val(){ f.disabled=!(a.value.trim().length>3 && c.value.trim().length>3); }
@@ -1190,88 +1367,229 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
   function ordinal(n){ n=+n; var s=['th','st','nd','rd'],v=n%100; return n+(s[(v-20)%10]||s[v]||s[0]); }
   screenZip();
 
-  /* 8 · slack dispositions + calendar */
-  var POSTS=[
-    {name:'Patricia Gomez', ini:'PG', color:'#27d08a', time:'9:41 AM',
-     facts:'Patricia Gomez · cabinet refacing · large kitchen · dated oak · Thu 2:00 PM', outcome:null, amount:''},
-    {name:'Linda Powell', ini:'LP', color:'#2f6bff', time:'9:06 AM',
-     facts:'Linda Powell · cabinet refacing · medium kitchen · worn doors · Wed 11:00 AM', outcome:null, amount:''},
-    {name:'Steve Morris', ini:'SM', color:'#5c8bff', time:'Yesterday',
-     facts:'Steve Morris · cabinet refacing · galley kitchen · fresh new look · Tue 4:30 PM', outcome:null, amount:''}
-  ];
-  var slackFeed=document.getElementById('slackFeed');
-  function titleFor(p){
-    if(p.outcome==='showed') return 'Showed';
-    if(p.outcome==='noshow') return 'No-show';
-    if(p.outcome==='closed') return p.amount?('Closed - $'+p.amount):'Closed';
-    return 'New appointment booked';
+  /* portal: appointments feed + calendar */
+  var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var DOW=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var nowP=new Date(), calY=nowP.getFullYear(), calM=nowP.getMonth();
+  function slot(day, time){
+    var dt=new Date(calY, calM, day);
+    return {day:day, dow:DOW[dt.getDay()], dateLabel:DOW[dt.getDay()]+', '+MONTHS[calM]+' '+day, time:time};
   }
-  function paintPost(i){
-    var p=POSTS[i], el=slackFeed.querySelector('[data-i="'+i+'"]');
+  var APPTS=[
+    {id:'mary', ini:'MC', color:'#27d08a', day:16, time:'10:00 AM', name:'Mary Chen', phone:'(951) 555-0148',
+     addr:'41220 Via Dolce, Temecula, CA 92592',
+     project:'Cabinet refacing · medium kitchen · dated oak, wants a white shaker look',
+     notes:'Both decision-makers will be home. Homeowner 9 years. Ready within 30 days. Financing walked through on the set call. She asked about a 10-day install window.'},
+    {id:'john', ini:'JA', color:'#2f6bff', day:16, time:'2:00 PM', name:'John Alvarez', phone:'(951) 555-0194',
+     addr:'31855 Rancho Vista Rd, Temecula, CA 92592',
+     project:'Cabinet refacing · large kitchen · doors are worn, keeping the layout',
+     notes:'His wife is the other decision-maker and confirmed she will be there. They want the work done before listing in the spring. Strong credit. Budget confirmed on the set call.'},
+    {id:'linda', ini:'LP', color:'#5c8bff', day:11, time:'11:00 AM', name:'Linda Powell', phone:'(951) 555-0162',
+     addr:'28740 Meadowlark Ln, Temecula, CA 92591',
+     project:'Cabinet refacing · medium kitchen · worn maple doors',
+     notes:'Single decision-maker. Homeowner 12 years. Wants to start inside 45 days. Set call confirmed the whole kitchen, not a single wall.'},
+    {id:'patricia', ini:'PG', color:'#f5bb3f', day:18, time:'1:30 PM', name:'Patricia Gomez', phone:'(951) 555-0177',
+     addr:'33410 Date St, Temecula, CA 92592',
+     project:'Cabinet refacing · large kitchen · dated oak',
+     notes:'Both homeowners on the set call. They have looked at refinishing and still want refacing. Timeline is this month.'},
+    {id:'steve', ini:'SM', color:'#8b93a7', day:8, time:'4:30 PM', name:'Steve Morris', phone:'(951) 555-0133',
+     addr:'29880 Winchester Rd, Temecula, CA 92591',
+     project:'Cabinet refacing · galley kitchen · wants a fresh new look',
+     notes:'Renter was screened out on a sibling lead. Steve owns this one. Galley layout, both decision-makers, evenings only.'}
+  ];
+  var MSGS=[
+    {kind:'booked', who:'mary', time:'9:41 AM', title:'New appointment booked'},
+    {kind:'ask', who:'john', time:'2:18 PM', title:'Appointment just finished, how did it go?', stage:'choose', amount:''},
+    {kind:'booked', who:'linda', time:'9:06 AM', title:'New appointment booked'},
+    {kind:'ask', who:'patricia', time:'4:02 PM', title:'Appointment just finished, how did it go?', stage:'choose', amount:''},
+    {kind:'booked', who:'steve', time:'Yesterday', title:'New appointment booked'}
+  ];
+  function apptBy(id){ for(var i=0;i<APPTS.length;i++){ if(APPTS[i].id===id) return APPTS[i]; } return null; }
+  function factsFor(a){
+    return a.name+' · cabinet refacing · '+a.dateLabel+' · '+a.time+' · '+a.addr;
+  }
+  APPTS.forEach(function(a){ var s=slot(a.day, a.time); a.dow=s.dow; a.dateLabel=s.dateLabel; });
+
+  var slackFeed=document.getElementById('slackFeed');
+  function msgClass(m){
+    if(m.kind!=='ask' || m.stage!=='done') return '';
+    if(m.resultKey==='closed') return 'done-closed';
+    if(m.resultKey==='noshow') return 'done-noshow';
+    if(m.resultKey==='resched') return 'done-resched';
+    if(m.resultKey==='think') return 'done-think';
+    if(m.resultKey==='no') return 'done-no';
+    return 'done-showed';
+  }
+  function actionsFor(m){
+    if(m.kind!=='ask' || m.stage==='done') return '';
+    if(m.stage==='verdict'){
+      return '<div class="sask">What was the verdict?</div>'+
+        '<button type="button" data-act="v-closed">Closed</button>'+
+        '<button type="button" data-act="v-think">Thinking about it</button>'+
+        '<button type="button" data-act="v-no">Not interested</button>';
+    }
+    if(m.stage==='amount'){
+      return '<div class="sask">How much did it close for?</div>'+
+        '<div class="amtrow"><span class="dol">$</span><input inputmode="numeric" placeholder="14500" aria-label="Job amount" maxlength="12"><button type="button" data-act="save-amt">Update</button></div>';
+    }
+    if(m.stage==='resched'){
+      return '<div class="sask">When did you move it?</div>'+
+        '<button type="button" data-act="r-thu">Thu 2:00 PM</button>'+
+        '<button type="button" data-act="r-fri">Fri 10:00 AM</button>'+
+        '<button type="button" data-act="r-mon">Mon 4:00 PM</button>';
+    }
+    return '<div class="sask">Set the disposition</div>'+
+      '<button type="button" data-act="showed">Showed</button>'+
+      '<button type="button" data-act="noshow">No-show</button>'+
+      '<button type="button" data-act="resched">Rescheduled</button>'+
+      '<button type="button" data-act="closed">Closed</button>';
+  }
+  function paintMsg(i){
+    var m=MSGS[i], a=apptBy(m.who), el=slackFeed.querySelector('[data-i="'+i+'"]');
     if(!el) return;
-    el.classList.remove('showed','noshow','closed');
-    if(p.outcome) el.classList.add(p.outcome);
-    el.querySelector('.stitle').textContent=titleFor(p);
-    el.querySelectorAll('.sbtns button').forEach(function(b){
-      var on=b.getAttribute('data-out')===p.outcome;
-      b.classList.toggle('on', on);
+    el.className='smsg '+msgClass(m);
+    el.querySelector('.stitle').textContent=m.title;
+    var act=el.querySelector('.sact');
+    act.innerHTML=actionsFor(m);
+    [].slice.call(act.querySelectorAll('button')).forEach(function(b){
+      b.addEventListener('click',function(e){
+        e.preventDefault(); e.stopPropagation();
+        onAct(i, b.getAttribute('data-act'), act);
+      });
     });
+    var input=act.querySelector('input');
+    if(input){
+      input.addEventListener('keydown',function(e){
+        e.stopPropagation();
+        if(e.key==='Enter'){ e.preventDefault(); saveAmt(i, input.value); }
+      });
+    }
+    el.querySelector('.sfacts').textContent=factsFor(a);
+  }
+  function saveAmt(i, raw){
+    var digits=String(raw||'').replace(/\D/g,'').slice(0,9);
+    var pretty=digits?Number(digits).toLocaleString('en-US'):'';
+    MSGS[i].amount=pretty;
+    MSGS[i].stage='done';
+    MSGS[i].resultKey='closed';
+    MSGS[i].title=pretty?('Closed - $'+pretty):'Closed';
+    paintMsg(i);
+  }
+  function onAct(i, act, box){
+    var m=MSGS[i], a=apptBy(m.who);
+    if(act==='showed'){ m.stage='verdict'; paintMsg(i); return; }
+    if(act==='closed' || act==='v-closed'){ m.stage='amount'; paintMsg(i); var inp=slackFeed.querySelector('[data-i="'+i+'"] input'); if(inp) inp.focus(); return; }
+    if(act==='noshow'){ m.stage='done'; m.resultKey='noshow'; m.title='No-show — '+a.name+' did not sit.'; paintMsg(i); return; }
+    if(act==='resched'){ m.stage='resched'; paintMsg(i); return; }
+    if(act==='v-think'){ m.stage='done'; m.resultKey='think'; m.title='Thinking about it — '+a.name+' sat and is deciding.'; paintMsg(i); return; }
+    if(act==='v-no'){ m.stage='done'; m.resultKey='no'; m.title='Not interested — '+a.name+' sat. Not moving forward.'; paintMsg(i); return; }
+    if(act==='save-amt'){ var input=box.querySelector('input'); saveAmt(i, input?input.value:''); return; }
+    if(act.indexOf('r-')===0){
+      var when=act==='r-fri'?'Fri 10:00 AM':act==='r-mon'?'Mon 4:00 PM':'Thu 2:00 PM';
+      m.stage='done'; m.resultKey='resched'; m.title='Rescheduled — '+when; paintMsg(i);
+    }
   }
   function renderSlack(){
-    slackFeed.innerHTML=POSTS.map(function(p,i){
+    slackFeed.innerHTML=MSGS.map(function(m,i){
+      var a=apptBy(m.who);
       return '<article class="smsg" data-i="'+i+'">'+
-        '<div class="sav" style="background:'+p.color+'">'+p.ini+'</div>'+
+        '<div class="sav" style="background:'+a.color+'">'+a.ini+'</div>'+
         '<div class="sbody">'+
-          '<div class="smeta"><span class="snm">Jitter</span><span class="sapp">BOT</span><span class="stm">'+p.time+'</span></div>'+
-          '<div class="stitle">'+titleFor(p)+'</div>'+
-          '<div class="sfacts">'+p.facts+'</div>'+
-          '<div class="sbtns">'+
-            '<button type="button" data-out="showed">Showed</button>'+
-            '<button type="button" data-out="noshow">No-show</button>'+
-            '<button type="button" data-out="closed">Closed</button>'+
-          '</div>'+
-          '<div class="samt"><span class="dol">$</span><input inputmode="numeric" placeholder="14500" aria-label="Job amount, optional" maxlength="12"><em class="hintamt">optional job amount</em></div>'+
+          '<div class="smeta"><span class="snm">Jitter</span><span class="sapp">BOT</span><span class="stm">'+m.time+'</span></div>'+
+          '<div class="stitle"></div><div class="sfacts"></div><div class="sact"></div>'+
         '</div></article>';
     }).join('');
-    [].slice.call(slackFeed.querySelectorAll('.smsg')).forEach(function(el){
-      var i=+el.getAttribute('data-i');
-      var input=el.querySelector('.samt input');
-      el.querySelectorAll('.sbtns button').forEach(function(b){
-        b.addEventListener('click',function(e){
-          e.preventDefault(); e.stopPropagation();
-          var out=b.getAttribute('data-out');
-          POSTS[i].outcome=out;
-          paintPost(i);
-          if(POSTS[i].outcome==='closed') input.focus();
-          else b.blur();
-        });
-      });
-      input.addEventListener('input',function(){
-        var digits=input.value.replace(/\D/g,'').slice(0,9);
-        POSTS[i].amount=digits?Number(digits).toLocaleString('en-US'):'';
-        if(POSTS[i].outcome!=='closed') POSTS[i].outcome='closed';
-        paintPost(i);
-      });
-      input.addEventListener('keydown',function(e){ e.stopPropagation(); });
-    });
+    MSGS.forEach(function(_,i){ paintMsg(i); });
   }
   renderSlack();
 
+  document.querySelectorAll('.ptab').forEach(function(tab){
+    tab.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      document.querySelectorAll('.ptab').forEach(function(t){ t.classList.toggle('on', t===tab); });
+      var id=tab.getAttribute('data-tab');
+      document.getElementById('pane-appts').classList.toggle('on', id==='appts');
+      document.getElementById('pane-cal').classList.toggle('on', id==='cal');
+    });
+  });
+  var portal=document.getElementById('portal');
+  if(portal) portal.addEventListener('click',function(e){ e.stopPropagation(); });
+
   (function(){
     var g=document.getElementById('dcalGrid'); if(!g) return;
-    var now=new Date(), y=now.getFullYear(), m=now.getMonth();
-    var firstDow=new Date(y,m,1).getDay(), dim=new Date(y,m+1,0).getDate();
-    var booked={}; [4,7,8,12,14,15,19,21,22,26].forEach(function(d){ booked[d]=(d%3===0?'g':''); });
-    var html=''; for(var p=0;p<firstDow;p++) html+='<div class="cd" style="border:none"></div>';
-    for(var d=1;d<=dim;d++){ var ev=Object.prototype.hasOwnProperty.call(booked,d)?'<span class="ev '+booked[d]+'"></span>':''; html+='<div class="cd">'+d+ev+'</div>'; }
+    var label=document.getElementById('calLabel');
+    if(label) label.textContent=MONTHS[calM]+' '+calY;
+    var firstDow=new Date(calY, calM, 1).getDay();
+    var dim=new Date(calY, calM+1, 0).getDate();
+    var byDay={};
+    APPTS.forEach(function(a){ (byDay[a.day]=byDay[a.day]||[]).push(a); });
+    var html='';
+    ['S','M','T','W','T','F','S'].forEach(function(d){ html+='<div class="dw">'+d+'</div>'; });
+    for(var p=0;p<firstDow;p++) html+='<div></div>';
+    for(var d=1;d<=dim;d++){
+      var list=byDay[d]||[];
+      var chips=list.map(function(a){ return '<span class="chip'+(a.id==='john'?' g':'')+'" data-id="'+a.id+'">'+a.name.split(' ')[0]+' · '+a.time.replace(':00','')+'</span>'; }).join('');
+      html+='<div class="day'+(list.length?'':'')+'" data-day="'+d+'">'+d+chips+'</div>';
+    }
     g.innerHTML=html;
+    var detail=document.getElementById('calDetail');
+    function showAppt(a){
+      [].slice.call(g.querySelectorAll('.day')).forEach(function(day){ day.classList.toggle('on', +day.getAttribute('data-day')===a.day); });
+      detail.innerHTML=
+        '<div class="who">'+esc(a.name)+'</div>'+
+        '<div class="when">'+esc(a.dateLabel)+' · '+esc(a.time)+'</div>'+
+        '<div class="dline"><span>Phone</span><b>'+esc(a.phone)+'</b></div>'+
+        '<div class="dline"><span>Address</span><b>'+esc(a.addr)+'</b></div>'+
+        '<div class="dline"><span>Project</span><b>'+esc(a.project)+'</b></div>'+
+        '<div class="dnotes"><div class="nl">Notes from the set call</div><p>'+esc(a.notes)+'</p></div>';
+    }
+    function showDay(day){
+      var list=byDay[day]||[];
+      [].slice.call(g.querySelectorAll('.day')).forEach(function(el){ el.classList.toggle('on', +el.getAttribute('data-day')===day); });
+      if(!list.length){
+        detail.innerHTML='<div class="idle">No cabinet refacing appointments on '+MONTHS[calM]+' '+day+'.</div>';
+        return;
+      }
+      if(list.length===1){ showAppt(list[0]); return; }
+      detail.innerHTML='<div class="who">'+list.length+' appointments</div><div class="when">'+MONTHS[calM]+' '+day+'</div>'+
+        list.map(function(a){ return '<button type="button" class="drop-toggle" data-open="'+a.id+'" style="margin:8px 8px 0 0">'+esc(a.name)+' · '+esc(a.time)+'</button>'; }).join('');
+      [].slice.call(detail.querySelectorAll('[data-open]')).forEach(function(b){
+        b.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation(); showAppt(apptBy(b.getAttribute('data-open'))); });
+      });
+    }
+    g.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var chip=e.target.closest ? e.target.closest('.chip') : null;
+      if(chip){ showAppt(apptBy(chip.getAttribute('data-id'))); return; }
+      var day=e.target.closest ? e.target.closest('.day') : null;
+      if(day) showDay(+day.getAttribute('data-day'));
+    });
   })();
+
+  document.querySelectorAll('.drop-toggle[data-drop]').forEach(function(b){
+    b.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var panel=document.getElementById('drop-'+b.getAttribute('data-drop'));
+      var open=panel.classList.toggle('open');
+      b.setAttribute('aria-expanded', open?'true':'false');
+      b.textContent=open?'Hide details':'What\'s included';
+    });
+  });
+  document.querySelectorAll('.choose').forEach(function(b){
+    b.addEventListener('click',function(e){
+      e.preventDefault(); e.stopPropagation();
+      var id=b.getAttribute('data-choose');
+      document.querySelectorAll('.offer').forEach(function(card){ card.classList.remove('chosen'); });
+      document.querySelectorAll('.choose').forEach(function(c){ c.textContent='Choose this option'; });
+      var card=document.getElementById(id==='pay'?'offer-pay':'offer-up');
+      card.classList.add('chosen');
+      b.textContent='Selected';
+    });
+  });
 
   function onLeave(i){ if(slides[i].id==='s-ads') leaveAds(); }
   function onEnter(i){
-    var sl=slides[i];
-    if(sl.id==='s-ads') enterAds();
-    if(sl.querySelector('#feed') && !builtFeed) buildFeed();
+    if(slides[i].id==='s-ads') enterAds();
   }
   onEnter(0);
 })();
