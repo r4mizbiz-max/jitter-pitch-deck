@@ -517,6 +517,19 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
 .choose{margin-top:auto;width:100%;justify-content:center}
 .offer.chosen .choose{background:#12306e}
 
+.pay3{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:6px}
+.pay-step{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;justify-content:center}
+.pay-step.end{border-color:rgba(245,187,63,.55);background:linear-gradient(180deg,rgba(245,187,63,.12),var(--panel2))}
+.pay-k{font-size:14px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue-l)}
+.pay-step.end .pay-k{color:var(--gold)}
+.pay-num{font-size:clamp(52px,5.6vw,80px);font-weight:900;letter-spacing:-2.4px;line-height:.92;margin:14px 0 12px}
+.pay-step.end .pay-num{color:var(--gold)}
+.pay-step p{font-size:clamp(18px,1.7vw,24px);line-height:1.3;font-weight:700;color:var(--ink);max-width:16em}
+.pay-step p span{display:block;margin-top:8px;color:var(--ink2);font-weight:650}
+.pay-punch{grid-template-columns:1fr;margin-top:14px}
+.slide.start{padding-bottom:108px}
+.pay-punch .rec{text-align:center;width:100%}
+
 .topbar{position:fixed;top:0;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:space-between;
   padding:0 24px;z-index:50;pointer-events:none}
 .topbar .lg{height:22px;opacity:.9;pointer-events:auto}
@@ -576,6 +589,10 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
   .widebtn{margin-top:6px}
   .slide.risk,.slide.agents,.slide.hud,.slide.invest,.slide.start{padding:52px 28px 74px}
   .slide.hud{padding-bottom:100px}
+  .slide.start{padding-bottom:108px}
+  .pay-step{padding:18px 20px}
+  .pay-num{margin:8px 0}
+  .pay-punch{margin-top:10px}
   .duel-card{padding:16px 18px}
   .duel-card h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
   .duel-card p{font-size:14.5px}
@@ -993,33 +1010,30 @@ h3{font-size:clamp(19px,2.3vw,25px);font-weight:800;letter-spacing:-.4px}
     </div>
   </section>
 
-  <!-- 12 · START TODAY -->
+  <!-- 13 · PRICING -->
   <section class="slide start" id="s-start">
     <div class="wrap wide">
-      <div class="kicker"><span class="dot"></span>Today</div>
-      <h2>How we start today.</h2>
-      <p class="lead">Two ways in. Same seated appointments. Open either one, then choose.</p>
-      <div class="offers">
-        <div class="offer" id="offer-pay">
-          <div class="offer-k">Pay as you go</div>
-          <div class="pair">
-            <div><div class="big">$500</div><div class="lbl">setup</div></div>
-            <div class="plus">+</div>
-            <div><div class="big">$247</div><div class="lbl">per seated appointment</div></div>
-          </div>
-          <button class="drop-toggle" type="button" data-drop="pay" aria-expanded="false">What's included</button>
-          <div class="drop" id="drop-pay">The <b>setup fee is non-refundable</b>, paid one time to get started. Then it's simply <b>$247 per seated appointment</b>, pay as you go.</div>
-          <button class="btn choose" type="button" data-choose="pay">Choose this option</button>
-        </div>
-        <div class="offer best" id="offer-up">
-          <div class="gv">Great value</div>
-          <div class="offer-k">Upfront</div>
-          <div class="offer-amt">$1,235</div>
-          <div class="offer-for">5 appointments upfront</div>
-          <button class="drop-toggle" type="button" data-drop="up" aria-expanded="false">What's included</button>
-          <div class="drop" id="drop-up">We <b>waive the setup fee</b>. You only pay for appointments — you just <b>buy 5 upfront</b>.</div>
-          <button class="btn choose" type="button" data-choose="up">Choose this option</button>
-        </div>
+      <div class="kicker"><span class="dot"></span>Pricing</div>
+      <h2>How you pay.</h2>
+      <div class="pay3">
+        <article class="pay-step">
+          <div class="pay-k">Step 1 · Start</div>
+          <div class="pay-num">$1,235</div>
+          <p>5 estimates.<span>$247 each.</span></p>
+        </article>
+        <article class="pay-step">
+          <div class="pay-k">Step 2 · Keep going</div>
+          <div class="pay-num">$247</div>
+          <p>Per estimate.<span>Pay as you go. No contract.</span></p>
+        </article>
+        <article class="pay-step end">
+          <div class="pay-k">Step 3 · At 10 estimates</div>
+          <div class="pay-num">10</div>
+          <p>Stop anytime. You lose nothing.<span>Or keep going and pay less per estimate.</span></p>
+        </article>
+      </div>
+      <div class="punch pay-punch">
+        <div class="rec">You only pay for estimates you get.</div>
       </div>
     </div>
   </section>
